@@ -5,6 +5,8 @@ I'm a JSON proxy for the UK National Rail Live Departure Board SOAP API
 
 ***
 
-[[CRS codes|CRS-station-codes]]
+**Documentation:**
 
-[[Hosting Quick Start|Hosting-Quick-Start]]
+- [[CRS codes|CRS-station-codes]]
+- [[Train Service IDs|Train-Service-IDs]]
+- [[Hosting Quick Start|Hosting-Quick-Start]]
