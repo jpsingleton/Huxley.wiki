@@ -19,7 +19,9 @@ You should now have a copy of Huxley running at https://{your app name}.apphb.co
 5. Open up your newly created site. Click on the Contiunous Deployment setup wizard.
 6. Authersize the use of your github account for Azure.
 7. Select the forked repo (make sure it's the main branch)
-8. Your Huxley app has been deployed on Azure Sites. You should have a copy running at https://{your app name}.azurewebsites.net
+8. Your Huxley app has been deployed on Azure Sites. 
+
+You should have a copy running at https://{your app name}.azurewebsites.net
 The free plan offers upto 10 websites and 5gb of data transfer each month. 
 
 You can also set up access tokens on App Harbor as part of the deployment so that you don't need to send your real access token on every request.
