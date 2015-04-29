@@ -18,11 +18,15 @@ You can also set up access tokens on App Harbor as part of the deployment so tha
 2. Fork the Huxley repository to your own account.
 3. Sign up to [Azure](http://azure.microsoft.com) - Note you may need to enter in a credit card.
 4. Go to your Azure Portal. Click on the plus sign and create a new web app.
-5. Open up your newly created site. Click on the Contiunous Deployment setup wizard.
-6. Authersize the use of your github account for Azure.
+5. Open up your newly created site. Click on the Continuous Deployment setup wizard.
+6. Authorize the use of your github account for Azure.
 7. Select the forked repo (make sure it's the main branch)
-8. Your Huxley app has been deployed on Azure Sites. 
+8. Your Huxley app has been deployed on Azure Sites.
+ 
 
 You should have a copy running at https://{your app name}.azurewebsites.net
 The free plan offers upto 10 websites and 5gb of data transfer each month. 
+
+If you wish to setup access tokens on Azure, you can edit the web.config via the Visual Studio>Server Explorer under the Websites>{you app name}>Files>web.config. Once you have changed the web.config simply save the file inside Visual Studio, you will be prompted with "are you sure you wish to save this to Azure" click yes and the app will be updated.
+
 
