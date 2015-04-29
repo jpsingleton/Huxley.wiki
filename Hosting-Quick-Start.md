@@ -10,6 +10,8 @@ To get your own completely free instance of Huxley follow these instructions:
 
 You should now have a copy of Huxley running at https://{your app name}.apphb.com.
 
+You can also set up access tokens on App Harbor as part of the deployment so that you don't need to send your real access token on every request.
+
 **On Azure Websites**
 
 1. Sign up for Github (if you haven't already!)
@@ -23,6 +25,4 @@ You should now have a copy of Huxley running at https://{your app name}.apphb.co
 
 You should have a copy running at https://{your app name}.azurewebsites.net
 The free plan offers upto 10 websites and 5gb of data transfer each month. 
-
-You can also set up access tokens on App Harbor as part of the deployment so that you don't need to send your real access token on every request.
 
