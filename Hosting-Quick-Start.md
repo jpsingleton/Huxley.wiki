@@ -11,6 +11,7 @@ To get your own completely free instance of Huxley follow these instructions:
 You should now have a copy of Huxley running at https://{your app name}.apphb.com.
 
 **On Azure Websites**
+
 1. Sign up for Github (if you haven't already!)
 2. Fork the Huxley repository to your own account.
 3. Sign up to [Azure](http://azure.microsoft.com) - Note you may need to enter in a credit card.
