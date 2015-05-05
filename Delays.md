@@ -1,6 +1,6 @@
 # Delays
 
-The **delays** API endpoint performs calculations server side to easily let you know with a simple response if there are problems on a particular route. It checks if trains are `Delayed`, `Cancelled` or more than 5 minutes late (configurable in the `Web.config` file).
+The **delays** API endpoint performs calculations server side to easily let you know with a simple response if there are problems on a particular route. It checks if trains are `Delayed`, `Cancelled` or more than 5 minutes late (configurable in the `Web.config` file). It also checks if there are no trains and rail replacement buses instead or if there are any National Rail Communication Centre (NRCC) disruption messages.
 
 ### URL Format
 [`/delays/{CRS|StationName}/{filterType}/{filterCRS|StationName}/{numRows}/{times}?accessToken={Your GUID token}`](https://huxley.apphb.com/delays/gtw/to/lon/50?accessToken=)
