@@ -9,7 +9,7 @@ As with the other endpoints, you can use a CRS code or station name as the locat
 Also, this endpoint will accept `LON` or `London` as a filter CRS to find trains going to or coming from any London terminal.
 
 Additionally, you can also pass in a single or comma separated list of 24 hour train times to filter on.
-_If times are provided then Darwin will only be queried from 2 hours before the earliest train to one hour after the latest train._
+_If times are provided then Darwin will only be queried from 2 hours before to one hour after each train._
 
 ## Examples
 - [`/delays/gtw/to/clj/25`](https://huxley.apphb.com/delays/gtw/to/clj/25?accessToken=)
