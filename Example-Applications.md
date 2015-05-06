@@ -3,6 +3,7 @@ This is a list of applications using Huxley and some extra example code.
 # Python
 - [Raspberry Pi & Blinky Tape (RGB LED strip) Train Delays Alerter](https://github.com/Blinkinlabs/BlinkyTape_Python/blob/master/Huxley_UK_Rail_Station_Delays.py) by [James Singleton](https://github.com/jpsingleton)
 - [UK Station Live Arrivals and Departures](https://github.com/OliPicard/UKStationLive) by [Oli Picard](https://github.com/OliPicard)
+- Pebble watch face (in development) by Mike Wilson
 
 # JavaScript
 Paste this into your web console <kbd>F12</kbd>:
