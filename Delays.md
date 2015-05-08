@@ -1,6 +1,7 @@
 # Delays
 
 The **delays** API endpoint performs calculations server side to easily let you know with a simple response if there are problems on a particular route. It checks if trains are `Delayed`, `Cancelled` or more than 5 minutes late (configurable in the `Web.config` file). It also checks if there are no trains and rail replacement buses instead or if there are any National Rail Communication Centre (NRCC) disruption messages.
+Statistics and a list of delayed trains are returned.
 
 ### URL Format
 [`/delays/{CRS|StationName}/{filterType}/{filterCRS|StationName}/{numRows}/{times}?accessToken={Your GUID token}`](https://huxley.apphb.com/delays/gtw/to/lon/50?accessToken=)
@@ -19,18 +20,54 @@ _If times are provided then Darwin will only be queried from 2 hours before to o
 - [`/delays/btn/to/london victoria/50/0729`](https://huxley.apphb.com/delays/btn/to/london victoria/50/0729?accessToken=)
 - [`/delays/btn/to/london/50/0729,0744,0748`](https://huxley.apphb.com/delays/btn/to/london/50/0729,0744,0748?accessToken=)
 
-**Sample Response:**
+This project to build a [Train Disruption Indicator with a Blinky Tape RGB LED Strip and Raspberry Pi](https://unop.uk/dev/train-disruption-indicator-with-a-blinky-tape-rgb-led-strip-and-raspberry-pi/) makes use of the delays API.
+
+**Sample Response** (for [`/delays/clapham junction/from/london/20`](https://huxley.apphb.com/delays/clapham junction/from/london/20?accessToken=)):
 ```javascript
 {
-  "generatedAt": "2015-04-24T14:59:29.6198809+01:00",
-  "locationName": "Gatwick Airport",
-  "crs": "GTW",
+  "generatedAt": "2015-05-08T11:28:33.7187169+01:00",
+  "locationName": "Clapham Junction",
+  "crs": "CLJ",
   "filterLocationName": "London",
   "filtercrs": "LON",
   "delays": true,
-  "totalTrainsDelayed": 8,
-  "totalDelayMinutes": 4,
-  "totalTrains": 20
+  "totalTrainsDelayed": 1,
+  "totalDelayMinutes": 16,
+  "totalTrains": 12,
+  "delayedTrains": [
+    {
+      "origin": [
+        {
+          "locationName": "London Waterloo",
+          "crs": "WAT",
+          "via": null,
+          "futureChangeTo": null,
+          "assocIsCancelled": false
+        }
+      ],
+      "destination": [
+        {
+          "locationName": "London Waterloo",
+          "crs": "WAT",
+          "via": null,
+          "futureChangeTo": null,
+          "assocIsCancelled": false
+        }
+      ],
+      "currentOrigins": null,
+      "currentDestinations": null,
+      "sta": null,
+      "eta": null,
+      "std": "11:20",
+      "etd": "11:28",
+      "platform": "3",
+      "operator": "South West Trains",
+      "operatorCode": "SW",
+      "isCircularRoute": false,
+      "serviceID": "F4GbTDZuLjb4VlXEYDuakg==",
+      "adhocAlerts": null
+    }
+  ]
 }
 ```
 
