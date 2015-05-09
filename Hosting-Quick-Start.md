@@ -1,6 +1,6 @@
 To get your own completely free instance of Huxley follow these instructions:
 
-**On App Harbor**
+# **On App Harbor**
 
 1. Sign up to GitHub if you haven't already
 2. Fork the Huxley repository to your own account
@@ -12,7 +12,19 @@ You should now have a copy of Huxley running at https://{your app name}.apphb.co
 
 You can also set up access tokens on App Harbor as part of the deployment so that you don't need to send your real access token on every request.
 
-**On Azure Websites**
+## Plan B
+
+AppHarbor can be _quirky_ at times. :rage3: 
+
+If you have problems then you can try [the old way of integrating with GitHub](https://support.appharbor.com/kb/3rd-party-integrations/integrating-with-github) which seems to be more reliable.
+
+To do this add AppHarbor as a service (there's a guide [here](https://developer.github.com/webhooks/#service-hooks)).
+It should look like this after: 
+![apphbgh](https://cloud.githubusercontent.com/assets/1695571/7551101/8b254e6e-f674-11e4-8db3-1d9ef26773bf.PNG)
+
+After that make a tweak to the master branch (e.g. edit the README via the web interface) and it should deploy. If that doesn't work then you can clone the repository locally and push to AppHarbor as a remote.
+
+# **On Azure Websites**
 
 1. Sign up for Github (if you haven't already!)
 2. Fork the Huxley repository to your own account.
