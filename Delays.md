@@ -30,6 +30,8 @@ The [London Terminals](https://en.wikipedia.org/wiki/London_station_group) are:
 - Waterloo (WAT)
 - Waterloo East (WAE)
 
+[More information](http://www.nationalrail.co.uk/times_fares/ticket_types/46587.aspx#terminals) on London Terminals.
+
 Additionally, you can also pass in a single or comma separated list of 24 hour train times to filter on.
 _If times are provided then Darwin will only be queried from 2 hours before to one hour after each train._
 
