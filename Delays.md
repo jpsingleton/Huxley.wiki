@@ -7,7 +7,28 @@ Statistics and a list of delayed trains are returned.
 [`/delays/{CRS|StationName}/{filterType}/{filterCRS|StationName}/{numRows}/{times}?accessToken={Your GUID token}`](https://huxley.apphb.com/delays/gtw/to/lon/50?accessToken=)
 
 As with the other endpoints, you can use a CRS code or station name as the location and/or filter location.
-Also, this endpoint will accept `LON` or `London` as a filter CRS to find trains going to or coming from any London terminal.
+Also, this endpoint will accept `LON` or `London` as a filter CRS to find trains going to or coming from any London Terminal.
+
+The [London Terminals](https://en.wikipedia.org/wiki/London_station_group) are: 
+
+- Blackfriars (BFR)
+- Cannon Street (CST)
+- Charing Cross (CHX)
+- City Thameslink (CTK)
+- Euston (EUS)
+- Fenchurch Street (FST)
+- King's Cross (KGX)
+- Liverpool Street (LST)
+- London Bridge (LBG)
+- Marylebone (MYB)
+- Moorgate (MOG)
+- Old Street (OLD)
+- Paddington (PAD)
+- St. Pancras (STP)
+- Vauxhall (VXH)
+- Victoria (VIC)
+- Waterloo (WAT)
+- Waterloo East (WAE)
 
 Additionally, you can also pass in a single or comma separated list of 24 hour train times to filter on.
 _If times are provided then Darwin will only be queried from 2 hours before to one hour after each train._
