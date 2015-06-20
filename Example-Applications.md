@@ -3,7 +3,6 @@ This is a list of applications using Huxley and some extra example code.
 # Python
 - [Train Disruption Indicator with a Blinky Tape RGB LED Strip and Raspberry Pi](https://unop.uk/dev/train-disruption-indicator-with-a-blinky-tape-rgb-led-strip-and-raspberry-pi/) by [James Singleton](https://github.com/jpsingleton)
 - [UK Station Live Arrivals and Departures](https://github.com/OliPicard/UKStationLive) by [Oli Picard](https://github.com/OliPicard)
-- Pebble watch face (in development) by Mike Wilson
 
 # JavaScript
 Paste this into your web console <kbd>F12</kbd>:
@@ -21,3 +20,6 @@ r.onreadystatechange = function () {
 };
 r.send();
 ```
+
+# Other
+- Pebble watch face (in development) by Mike Wilson
