@@ -5,7 +5,9 @@ This is a list of applications using Huxley and some extra example code.
 - [UK Station Live Arrivals and Departures](https://github.com/OliPicard/UKStationLive) by [Oli Picard](https://github.com/OliPicard)
 
 # JavaScript
-Paste this into your web console <kbd>F12</kbd>:
+- [InstaBail](https://instabail.uk/): An app to help you instantly bail on your mates.
+
+- Example code (paste this into your web console <kbd>F12</kbd>):
 ```javascript
 var r = new XMLHttpRequest();
 r.open("GET", "https://huxley.apphb.com/all/stp/from/bxs/1?accessToken=DA1C7740-9DA0-11E4-80E6-A920340000B1", true);
