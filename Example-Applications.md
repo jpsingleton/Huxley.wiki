@@ -23,5 +23,6 @@ r.onreadystatechange = function () {
 r.send();
 ```
 
-# Other
-- Pebble watch face (in development) by Mike Wilson
+# Pebble
+- [Commuter Bliss UK](https://github.com/stevenblair/commuter-bliss-uk) by [Steven Blair](http://personal.strath.ac.uk/steven.m.blair/)
+- ??? (in development) by Mike Wilson
