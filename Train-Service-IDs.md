@@ -13,3 +13,7 @@ var sid = new Guid(Convert.FromBase64String(si.serviceID));
 You can still use the Base64 version but to avoid issues you should include it as a query string parameter instead of in the path:
 
 `/service?accessToken=[Your GUID token]&ServiceId=[Base64 Service ID]`
+
+***
+
+A better solution may be to use [Base64 URL safe encoding ](https://tools.ietf.org/html/rfc4648#section-5).
