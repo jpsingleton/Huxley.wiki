@@ -16,4 +16,4 @@ You can still use the Base64 version but to avoid issues you should include it a
 
 ***
 
-A better solution may be to use [Base64 URL safe encoding ](https://tools.ietf.org/html/rfc4648#section-5).
+A better solution may be to use [Base64 URL safe encoding](https://tools.ietf.org/html/rfc4648#section-5). Huxley provides and accepts this.
